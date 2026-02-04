@@ -57,7 +57,7 @@ func (t *CalculatorTool) calculate(ctx context.Context, args map[string]interfac
 // evalExpression 计算表达式（简单实现）
 func evalExpression(expr string) (float64, error) {
 	// 使用 Go 的 AST 解析器进行安全的表达式计算
-	fset := token.NewFileSet()
+	// fset := token.NewFileSet()
 	node, err := parser.ParseExpr(expr)
 	if err != nil {
 		return 0, fmt.Errorf("invalid expression: %w", err)
